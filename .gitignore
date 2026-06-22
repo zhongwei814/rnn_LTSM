@@ -1,0 +1,9 @@
+# IDE
+.idea/
+
+# PyTorch 模型文件
+*.pth
+
+# Python
+__pycache__/
+*.pyc
